@@ -9,15 +9,15 @@
 <div align="center">
   <h1>Hi, I'm Tarık Kılıç</h1>
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=700&color=00F7FF&center=true&vCenter=true&width=760&lines=Electrical+%26+Electronics+Engineering+Student;Embedded+Systems+Developer;STM32+%7C+Circuit+Design+%7C+PCB+Design;Building+systems+from+schematic+to+firmware"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=700&color=00F7FF&center=true&vCenter=true&width=760&lines=Electrical+%26+Electronics+Engineering+Student;Embedded+Systems+Developer;STM32+%7C+Learning+Circuit+%26+PCB+Design;Building+systems+from+schematic+to+firmware"
     alt="Animated typing introduction"
   />
 </div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Focus-Embedded%20Systems-00ff88?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/Design-Circuit%20%26%20Schematic-ffb000?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/PCB-Design%20%26%20Layout-00d9ff?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/Interest-Circuit%20%26%20Schematic-ffb000?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/Learning-PCB%20Design%20%26%20Layout-00d9ff?style=for-the-badge&labelColor=0b0f14" />
   <img src="https://img.shields.io/badge/MCU-STM32-ff4d6d?style=for-the-badge&labelColor=0b0f14&logo=stmicroelectronics&logoColor=white" />
 </div>
 
@@ -40,13 +40,13 @@
   <p><code>FROM SCHEMATIC TO FIRMWARE</code></p>
 </div>
 
-I am an Electrical & Electronics Engineering student focused on embedded systems, circuit design, schematic capture, and PCB development.
+I am an Electrical & Electronics Engineering student focused on embedded systems and currently developing my skills in circuit design, schematic capture, and PCB development.
 
-My work sits at the hardware-software boundary. I enjoy taking an idea from component selection and schematic design to PCB layout, board bring-up, and embedded firmware.
+My main experience is on the embedded software side. I am now learning how to take an idea from component selection and schematic design to PCB layout, board bring-up, and embedded firmware.
 
 - Embedded development with STM32 and ESP32 microcontrollers
-- Analog and digital circuit design, component selection, and interface protection
-- Schematic capture, PCB placement, routing, and design-for-manufacturing basics
+- Currently learning analog and digital circuit design, component selection, and interface protection
+- Practicing schematic capture, PCB placement, routing, and design-for-manufacturing basics
 - CAN, I2C, UART, and SPI interfaces with sensors and external modules
 - Hardware bring-up and debugging with a multimeter, oscilloscope, and logic analyzer
 - Low-level programming with C/C++ and engineering tools with Python
@@ -67,9 +67,9 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-### 🧩 Circuit & PCB Design
+### 🧩 Circuit & PCB Design — Learning
 
-![KiCad](https://img.shields.io/badge/KiCad-Schematic%20%26%20PCB-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![Altium Designer](https://img.shields.io/badge/Altium%20Designer-Learning-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white)
 ![Circuit Design](https://img.shields.io/badge/Circuit-Design-00ff88?style=for-the-badge&labelColor=0b0f14)
 ![PCB Layout](https://img.shields.io/badge/PCB-Layout%20%26%20Routing-ffb000?style=for-the-badge&labelColor=0b0f14)
 ![Hardware Debug](https://img.shields.io/badge/Hardware-Debug%20%26%20Testing-00d9ff?style=for-the-badge&labelColor=0b0f14)
@@ -87,13 +87,13 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 ---
 
 <div align="center">
-  <h2>🔬 Engineering Focus</h2>
-  <p><code>DESIGN · INTEGRATE · MEASURE · VALIDATE</code></p>
+  <h2>🔬 Learning & Engineering Focus</h2>
+  <p><code>LEARN · DESIGN · INTEGRATE · VALIDATE</code></p>
 </div>
 
-- Circuit analysis, component selection, and datasheet-driven design
-- Schematic capture with clear power, protection, and interface sections
-- PCB placement, routing, grounding, and design-for-manufacturing checks
+- Learning circuit analysis, component selection, and datasheet-driven design
+- Practicing schematic capture with clear power, protection, and interface sections
+- Developing PCB placement, routing, grounding, and design-for-manufacturing skills
 - STM32 board-level integration with sensors and external modules
 - CAN, I2C, UART, and SPI hardware interface design
 - Board bring-up, measurement, fault finding, and design validation
@@ -146,7 +146,7 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 </div>
 
 <div align="center">
-  <p>Open to engineering internships, circuit and PCB design projects, embedded hardware development, and technical research opportunities.</p>
+  <p>Open to engineering internships and projects where I can contribute in embedded systems while continuing to develop my circuit and PCB design skills.</p>
 
   <a href="mailto:kilic.starik@gmail.com">
     <img src="https://img.shields.io/badge/Email-kilic.starik%40gmail.com-ff4d6d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0f14" />
@@ -156,7 +156,7 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 ---
 
 <div align="center">
-  <sub>Built around circuit design, embedded hardware, and firmware-hardware integration.</sub>
+  <sub>Learning through embedded systems, circuit design, and hands-on hardware development.</sub>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=90&section=footer" width="100%" />
