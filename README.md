@@ -9,16 +9,16 @@
 <div align="center">
   <h1>Hi, I'm Tarık Kılıç</h1>
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=700&color=00F7FF&center=true&vCenter=true&width=760&lines=Electrical+%26+Electronics+Engineering+Student;Embedded+Systems+Developer;STM32+%7C+RF+%7C+SDR+%7C+Signal+Processing;Building+systems+that+sense%2C+communicate+and+react"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=700&color=00F7FF&center=true&vCenter=true&width=760&lines=Electrical+%26+Electronics+Engineering+Student;Embedded+Systems+Developer;STM32+%7C+Circuit+Design+%7C+PCB+Design;Building+systems+from+schematic+to+firmware"
     alt="Animated typing introduction"
   />
 </div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Focus-Embedded%20Systems-00ff88?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/RF-SDR%20%26%20Wireless-ffb000?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/Signal-Processing-00d9ff?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/Current-PARS%20Hyperloop-ff4d6d?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/Design-Circuit%20%26%20Schematic-ffb000?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/PCB-Design%20%26%20Layout-00d9ff?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/MCU-STM32-ff4d6d?style=for-the-badge&labelColor=0b0f14&logo=stmicroelectronics&logoColor=white" />
 </div>
 
 <br />
@@ -29,9 +29,6 @@
   </a>
   <a href="https://github.com/tarikskilic">
     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/tarikskilic/PARS-Hyperloop-Firmware">
-    <img src="https://img.shields.io/badge/PARS-Hyperloop%20Firmware-ffb000?style=flat-square&logo=github&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=tarikskilic&style=flat-square&color=00d9ff&label=Profile+Views" alt="Profile views" />
 </div>
