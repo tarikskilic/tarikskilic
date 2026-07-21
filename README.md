@@ -35,7 +35,10 @@
 
 ---
 
-## About Me
+<div align="center">
+  <h2>⚡ About Me</h2>
+  <p><code>FROM SCHEMATIC TO FIRMWARE</code></p>
+</div>
 
 I am an Electrical & Electronics Engineering student focused on embedded systems, circuit design, schematic capture, and PCB development.
 
@@ -50,25 +53,28 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 
 ---
 
-## Tech Stack
+<div align="center">
+  <h2>🧰 Tech Stack</h2>
+  <p><code>TOOLS · PLATFORMS · ENGINEERING WORKFLOW</code></p>
+</div>
 
 <div align="center">
 
-### Embedded & Hardware
+### ⚙️ Embedded & Hardware
 
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-111111?style=for-the-badge&logo=espressif&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-### Circuit & PCB Design
+### 🧩 Circuit & PCB Design
 
 ![KiCad](https://img.shields.io/badge/KiCad-Schematic%20%26%20PCB-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
 ![Circuit Design](https://img.shields.io/badge/Circuit-Design-00ff88?style=for-the-badge&labelColor=0b0f14)
 ![PCB Layout](https://img.shields.io/badge/PCB-Layout%20%26%20Routing-ffb000?style=for-the-badge&labelColor=0b0f14)
 ![Hardware Debug](https://img.shields.io/badge/Hardware-Debug%20%26%20Testing-00d9ff?style=for-the-badge&labelColor=0b0f14)
 
-### Languages & Tools
+### 💻 Languages & Tools
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -80,7 +86,10 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 
 ---
 
-## Engineering Focus
+<div align="center">
+  <h2>🔬 Engineering Focus</h2>
+  <p><code>DESIGN · INTEGRATE · MEASURE · VALIDATE</code></p>
+</div>
 
 - Circuit analysis, component selection, and datasheet-driven design
 - Schematic capture with clear power, protection, and interface sections
@@ -92,7 +101,10 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 
 ---
 
-## GitHub Activity
+<div align="center">
+  <h2>📊 GitHub Activity</h2>
+  <p><code>BUILDING IN PUBLIC</code></p>
+</div>
 
 <div align="center">
   <a href="https://github.com/tarikskilic?tab=followers">
@@ -112,7 +124,10 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 
 ---
 
-## Design Goals
+<div align="center">
+  <h2>🎯 Design Goals</h2>
+  <p><code>CIRCUIT · PCB · STM32 · VALIDATION</code></p>
+</div>
 
 ```text
 > embedded systems
@@ -125,7 +140,10 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 
 ---
 
-## Contact
+<div align="center">
+  <h2>📬 Contact</h2>
+  <p><code>LET'S BUILD SOMETHING REAL</code></p>
+</div>
 
 <div align="center">
   <p>Open to engineering internships, circuit and PCB design projects, embedded hardware development, and technical research opportunities.</p>
