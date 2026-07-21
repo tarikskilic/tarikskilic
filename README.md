@@ -37,15 +37,16 @@
 
 ## About Me
 
-I am an Electrical & Electronics Engineering student focused on embedded systems, RF technologies, SDR workflows, and wireless communication systems.
+I am an Electrical & Electronics Engineering student focused on embedded systems, circuit design, schematic capture, and PCB development.
 
-My work sits close to the hardware-software boundary: microcontrollers, sensors, RF modules, Linux-based edge devices, signal analysis, and communication protocols. I enjoy building systems that can sense, process, communicate, and react in real time.
+My work sits at the hardware-software boundary. I enjoy taking an idea from component selection and schematic design to PCB layout, board bring-up, and embedded firmware.
 
-- Embedded development with STM32, ESP32, and Raspberry Pi
-- RF, SDR, LoRa, and wireless communication experiments
-- Signal processing, spectrum analysis, and field-oriented testing
-- Low-level programming with C/C++ and rapid prototyping with Python
-- Interest areas: electronic warfare concepts, telemetry, IoT, and autonomous embedded platforms
+- Embedded development with STM32 and ESP32 microcontrollers
+- Analog and digital circuit design, component selection, and interface protection
+- Schematic capture, PCB placement, routing, and design-for-manufacturing basics
+- CAN, I2C, UART, and SPI interfaces with sensors and external modules
+- Hardware bring-up and debugging with a multimeter, oscilloscope, and logic analyzer
+- Low-level programming with C/C++ and engineering tools with Python
 
 ---
 
@@ -60,12 +61,12 @@ My work sits close to the hardware-software boundary: microcontrollers, sensors,
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-### RF, SDR & Communications
+### Circuit & PCB Design
 
-![LoRa](https://img.shields.io/badge/LoRa-Wireless-00ff88?style=for-the-badge&labelColor=0b0f14)
-![SDR](https://img.shields.io/badge/SDR-Spectrum%20Analysis-ffb000?style=for-the-badge&labelColor=0b0f14)
-![Signal Processing](https://img.shields.io/badge/Signal%20Processing-DSP-00d9ff?style=for-the-badge&labelColor=0b0f14)
-![RF](https://img.shields.io/badge/RF-Communications-ff4d6d?style=for-the-badge&labelColor=0b0f14)
+![KiCad](https://img.shields.io/badge/KiCad-Schematic%20%26%20PCB-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![Circuit Design](https://img.shields.io/badge/Circuit-Design-00ff88?style=for-the-badge&labelColor=0b0f14)
+![PCB Layout](https://img.shields.io/badge/PCB-Layout%20%26%20Routing-ffb000?style=for-the-badge&labelColor=0b0f14)
+![Hardware Debug](https://img.shields.io/badge/Hardware-Debug%20%26%20Testing-00d9ff?style=for-the-badge&labelColor=0b0f14)
 
 ### Languages & Tools
 
@@ -79,25 +80,15 @@ My work sits close to the hardware-software boundary: microcontrollers, sensors,
 
 ---
 
-## Featured Projects
+## Engineering Focus
 
-### [PARS Hyperloop Firmware](https://github.com/tarikskilic/PARS-Hyperloop-Firmware)
-
-Firmware architecture for the PARS Hyperloop vehicle, covering safety management, distributed temperature monitoring, CAN communication, hardware integration documentation, and host-tested embedded modules.
-
-<div align="center">
-  <img src="https://img.shields.io/badge/SMU-Software%20Ready-00ff88?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/TEMP-Software%20Ready-00d9ff?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/FCC-Development%20Pending-ffb000?style=for-the-badge&labelColor=0b0f14" />
-  <img src="https://img.shields.io/badge/CAN-500%20kbit%2Fs-ff4d6d?style=for-the-badge&labelColor=0b0f14" />
-</div>
-
-#### Engineering interests and ongoing work
-
-- RF signal detection and SDR-based spectrum analysis
-- LoRa telemetry and long-range wireless communication
-- STM32/ESP32 control, monitoring, and sensor platforms
-- Raspberry Pi based data acquisition and edge systems
+- Circuit analysis, component selection, and datasheet-driven design
+- Schematic capture with clear power, protection, and interface sections
+- PCB placement, routing, grounding, and design-for-manufacturing checks
+- STM32 board-level integration with sensors and external modules
+- CAN, I2C, UART, and SPI hardware interface design
+- Board bring-up, measurement, fault finding, and design validation
+- Firmware-hardware co-design from first prototype to a testable system
 
 ---
 
@@ -116,15 +107,15 @@ Firmware architecture for the PARS Hyperloop vehicle, covering safety management
 
 ---
 
-## Current Focus
+## Design Goals
 
 ```text
 > embedded systems
-> RF signal analysis
-> SDR experiments
-> LoRa communication
-> signal processing
-> field-ready engineering tools
+> circuit and schematic design
+> PCB layout and routing
+> STM32 hardware integration
+> power and interface design
+> hardware debugging and validation
 ```
 
 ---
@@ -132,7 +123,7 @@ Firmware architecture for the PARS Hyperloop vehicle, covering safety management
 ## Contact
 
 <div align="center">
-  <p>Open to engineering internships, embedded systems projects, RF/SDR collaborations, and technical research opportunities.</p>
+  <p>Open to engineering internships, circuit and PCB design projects, embedded hardware development, and technical research opportunities.</p>
 
   <a href="mailto:kilic.starik@gmail.com">
     <img src="https://img.shields.io/badge/Email-kilic.starik%40gmail.com-ff4d6d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0f14" />
@@ -142,7 +133,7 @@ Firmware architecture for the PARS Hyperloop vehicle, covering safety management
 ---
 
 <div align="center">
-  <sub>Built around RF curiosity, embedded systems, and signal hunting.</sub>
+  <sub>Built around circuit design, embedded hardware, and firmware-hardware integration.</sub>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=90&section=footer" width="100%" />
