@@ -1,32 +1,39 @@
 <div align="center">
-  <img src="./assets/banner.gif" alt="RF radar signal tracking banner" width="100%" />
+  <a href="https://tenor.com/view/naruto-angry-angry-naruto-naruto-naruto-uzumaki-gif-15217141915597779254">
+    <img src="./assets/banner.gif" alt="Naruto animated profile banner" width="100%" />
+  </a>
 </div>
 
-<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20,24&height=4&section=header" width="100%" />
 
 <div align="center">
-  <h1>Hi, I'm Tarik Kilic</h1>
-  <h3>Electrical & Electronics Engineering Student | Embedded Systems Developer | RF & SDR Enthusiast</h3>
+  <h1>Hi, I'm Tarık Kılıç</h1>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=700&color=00F7FF&center=true&vCenter=true&width=760&lines=Electrical+%26+Electronics+Engineering+Student;Embedded+Systems+Developer;STM32+%7C+RF+%7C+SDR+%7C+Signal+Processing;Building+systems+that+sense%2C+communicate+and+react"
+    alt="Animated typing introduction"
+  />
 </div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Focus-Embedded%20Systems-00ff88?style=for-the-badge&labelColor=0b0f14" />
   <img src="https://img.shields.io/badge/RF-SDR%20%26%20Wireless-ffb000?style=for-the-badge&labelColor=0b0f14" />
   <img src="https://img.shields.io/badge/Signal-Processing-00d9ff?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/Current-PARS%20Hyperloop-ff4d6d?style=for-the-badge&labelColor=0b0f14" />
 </div>
 
 <br />
 
 <div align="center">
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:kilic.starik@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-ff4d6d?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/your-linkedin">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/tarikskilic">
     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
+  <a href="https://github.com/tarikskilic/PARS-Hyperloop-Firmware">
+    <img src="https://img.shields.io/badge/PARS-Hyperloop%20Firmware-ffb000?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=tarikskilic&style=flat-square&color=00d9ff&label=Profile+Views" alt="Profile views" />
 </div>
 
 ---
@@ -77,62 +84,37 @@ My work sits close to the hardware-software boundary: microcontrollers, sensors,
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>RF Signal Detection & Analysis</h3>
-      <p>Experiments focused on detecting, observing, and analyzing RF signals using SDR-based workflows and signal processing techniques.</p>
-      <p>
-        <img src="https://img.shields.io/badge/SDR-00ff88?style=flat-square&labelColor=0b0f14" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/DSP-00d9ff?style=flat-square&labelColor=0b0f14" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3>LoRa Telemetry System</h3>
-      <p>Embedded wireless communication system for long-range telemetry, sensor data transfer, and field-oriented testing.</p>
-      <p>
-        <img src="https://img.shields.io/badge/LoRa-ffb000?style=flat-square&labelColor=0b0f14" />
-        <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" />
-        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>Embedded Control Platform</h3>
-      <p>Microcontroller-based control and monitoring architecture using STM32/ESP32, sensors, and real-time embedded software.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Embedded-00ff88?style=flat-square&labelColor=0b0f14" />
-        <img src="https://img.shields.io/badge/ESP32-111111?style=flat-square&logo=espressif&logoColor=white" />
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3>Raspberry Pi Edge System</h3>
-      <p>Linux-based edge computing setup for data acquisition, communication, automation, and hardware integration.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+### [PARS Hyperloop Firmware](https://github.com/tarikskilic/PARS-Hyperloop-Firmware)
+
+Firmware architecture for the PARS Hyperloop vehicle, covering safety management, distributed temperature monitoring, CAN communication, hardware integration documentation, and host-tested embedded modules.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/SMU-Software%20Ready-00ff88?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/TEMP-Software%20Ready-00d9ff?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/FCC-Development%20Pending-ffb000?style=for-the-badge&labelColor=0b0f14" />
+  <img src="https://img.shields.io/badge/CAN-500%20kbit%2Fs-ff4d6d?style=for-the-badge&labelColor=0b0f14" />
+</div>
+
+#### Engineering interests and ongoing work
+
+- RF signal detection and SDR-based spectrum analysis
+- LoRa telemetry and long-range wireless communication
+- STM32/ESP32 control, monitoring, and sensor platforms
+- Raspberry Pi based data acquisition and edge systems
 
 ---
 
 ## GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0b0f14&title_color=00ff88&icon_color=ffb000&text_color=d6f5e3" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0b0f14&title_color=00ff88&text_color=d6f5e3" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tarikskilic&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0b0f14&title_color=00ff88&icon_color=ffb000&text_color=d6f5e3" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarikskilic&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0b0f14&title_color=00ff88&text_color=d6f5e3" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=0B0F14&ring=00FF88&fire=FFB000&currStreakLabel=00FF88" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=tarikskilic&theme=dark&hide_border=true&background=0B0F14&ring=00FF88&fire=FFB000&currStreakLabel=00FF88" />
 </div>
 
 ---
@@ -155,11 +137,8 @@ My work sits close to the hardware-software boundary: microcontrollers, sensors,
 <div align="center">
   <p>Open to engineering internships, embedded systems projects, RF/SDR collaborations, and technical research opportunities.</p>
 
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-your.email@example.com-ff4d6d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0f14" />
-  </a>
-  <a href="https://www.linkedin.com/in/your-linkedin">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0f14" />
+  <a href="mailto:kilic.starik@gmail.com">
+    <img src="https://img.shields.io/badge/Email-kilic.starik%40gmail.com-ff4d6d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0f14" />
   </a>
 </div>
 
@@ -168,3 +147,5 @@ My work sits close to the hardware-software boundary: microcontrollers, sensors,
 <div align="center">
   <sub>Built around RF curiosity, embedded systems, and signal hunting.</sub>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=90&section=footer" width="100%" />
