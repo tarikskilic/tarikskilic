@@ -33,7 +33,7 @@
   <img src="https://komarev.com/ghpvc/?username=tarikskilic&style=flat-square&color=00d9ff&label=Profile+Views" alt="Profile views" />
 </div>
 
----
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
 
 <div align="center">
   <h2>⚡ About Me</h2>
@@ -51,7 +51,13 @@ My main experience is on the embedded software side. I am now learning how to ta
 - Hardware measurement and digital debugging with a multimeter and logic analyzer; currently learning systematic board bring-up
 - Low-level programming with C/C++ and engineering tools with Python
 
----
+<div align="center">
+  <h2>🔄 Engineering Workflow</h2>
+  <p><code>TURNING AN IDEA INTO A TESTABLE SYSTEM</code></p>
+  <img src="./assets/engineering-workflow.svg" width="100%" alt="Idea to schematic, PCB, assembly, firmware, and test workflow" />
+</div>
+
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
 
 <div align="center">
   <h2>🧰 Tech Stack</h2>
@@ -84,22 +90,35 @@ My main experience is on the embedded software side. I am now learning how to ta
 
 </div>
 
----
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <h2>🔬 Learning & Engineering Focus</h2>
-  <p><code>LEARN · DESIGN · INTEGRATE · VALIDATE</code></p>
+  <h2>📚 Currently Learning</h2>
+  <p><code>PROGRESS THROUGH PRACTICE</code></p>
 </div>
 
-- Learning circuit analysis, component selection, and datasheet-driven design
-- Practicing schematic capture with clear power, protection, and interface sections
-- Developing PCB placement, routing, grounding, and design-for-manufacturing skills
+| Learning area | Current direction |
+|---|---|
+| **Altium Designer** | Schematic capture, component libraries, and PCB workflow |
+| **Circuit fundamentals** | Analog/digital building blocks and datasheet-based component selection |
+| **PCB design** | Placement, routing, grounding, and manufacturability basics |
+| **Power & protection** | Regulation, decoupling, reverse-polarity, and interface protection |
+| **Board bring-up** | Structured checks using a multimeter and logic analyzer |
+
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <h2>🔬 Engineering Direction</h2>
+  <p><code>DESIGN · INTEGRATE · DOCUMENT · VALIDATE</code></p>
+</div>
+
 - STM32 board-level integration with sensors and external modules
 - CAN, I2C, UART, and SPI hardware interface design
-- Learning board bring-up, measurement, fault finding, and design validation
 - Firmware-hardware co-design from first prototype to a testable system
+- Clear pin maps, connection notes, and hardware integration documentation
+- Repeatable testing, fault isolation, and design validation
 
----
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
 
 <div align="center">
   <h2>📊 GitHub Activity</h2>
@@ -122,7 +141,7 @@ My main experience is on the embedded software side. I am now learning how to ta
   <a href="https://github.com/tarikskilic?tab=overview">View contribution activity on GitHub</a>
 </p>
 
----
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
 
 <div align="center">
   <h2>🎯 Design Goals</h2>
@@ -138,7 +157,7 @@ My main experience is on the embedded software side. I am now learning how to ta
 > learning hardware debugging and validation
 ```
 
----
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
 
 <div align="center">
   <h2>📬 Contact</h2>
@@ -153,7 +172,7 @@ My main experience is on the embedded software side. I am now learning how to ta
   </a>
 </div>
 
----
+<img src="./assets/circuit-divider.svg" width="100%" alt="" />
 
 <div align="center">
   <sub>Learning through embedded systems, circuit design, and hands-on hardware development.</sub>
