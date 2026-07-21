@@ -48,7 +48,7 @@ My main experience is on the embedded software side. I am now learning how to ta
 - Currently learning analog and digital circuit design, component selection, and interface protection
 - Practicing schematic capture, PCB placement, routing, and design-for-manufacturing basics
 - CAN, I2C, UART, and SPI interfaces with sensors and external modules
-- Interested in learning hardware bring-up, measurement, and systematic fault finding
+- Hardware measurement and digital debugging with a multimeter and logic analyzer; currently learning systematic board bring-up
 - Low-level programming with C/C++ and engineering tools with Python
 
 ---
@@ -72,7 +72,7 @@ My main experience is on the embedded software side. I am now learning how to ta
 ![Altium Designer](https://img.shields.io/badge/Altium%20Designer-Learning-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white)
 ![Circuit Design](https://img.shields.io/badge/Circuit-Design-00ff88?style=for-the-badge&labelColor=0b0f14)
 ![PCB Layout](https://img.shields.io/badge/PCB-Layout%20%26%20Routing-ffb000?style=for-the-badge&labelColor=0b0f14)
-![Hardware Testing](https://img.shields.io/badge/Hardware%20Testing-Learning-00d9ff?style=for-the-badge&labelColor=0b0f14)
+![Digital Debug](https://img.shields.io/badge/Digital%20Debug-Logic%20Analyzer-00d9ff?style=for-the-badge&labelColor=0b0f14)
 
 ### 💻 Languages & Tools
 
