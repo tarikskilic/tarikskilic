@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://tenor.com/view/naruto-angry-angry-naruto-naruto-naruto-uzumaki-gif-15217141915597779254">
-    <img src="./assets/banner.gif" alt="Naruto animated profile banner" width="100%" />
+    <img src="./assets/naruto-banner.gif" alt="Naruto animated profile banner" width="100%" />
   </a>
 </div>
 
