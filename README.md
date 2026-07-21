@@ -48,7 +48,7 @@ My main experience is on the embedded software side. I am now learning how to ta
 - Currently learning analog and digital circuit design, component selection, and interface protection
 - Practicing schematic capture, PCB placement, routing, and design-for-manufacturing basics
 - CAN, I2C, UART, and SPI interfaces with sensors and external modules
-- Hardware bring-up and debugging with a multimeter, oscilloscope, and logic analyzer
+- Interested in learning hardware bring-up, measurement, and systematic fault finding
 - Low-level programming with C/C++ and engineering tools with Python
 
 ---
@@ -72,7 +72,7 @@ My main experience is on the embedded software side. I am now learning how to ta
 ![Altium Designer](https://img.shields.io/badge/Altium%20Designer-Learning-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white)
 ![Circuit Design](https://img.shields.io/badge/Circuit-Design-00ff88?style=for-the-badge&labelColor=0b0f14)
 ![PCB Layout](https://img.shields.io/badge/PCB-Layout%20%26%20Routing-ffb000?style=for-the-badge&labelColor=0b0f14)
-![Hardware Debug](https://img.shields.io/badge/Hardware-Debug%20%26%20Testing-00d9ff?style=for-the-badge&labelColor=0b0f14)
+![Hardware Testing](https://img.shields.io/badge/Hardware%20Testing-Learning-00d9ff?style=for-the-badge&labelColor=0b0f14)
 
 ### 💻 Languages & Tools
 
@@ -96,7 +96,7 @@ My main experience is on the embedded software side. I am now learning how to ta
 - Developing PCB placement, routing, grounding, and design-for-manufacturing skills
 - STM32 board-level integration with sensors and external modules
 - CAN, I2C, UART, and SPI hardware interface design
-- Board bring-up, measurement, fault finding, and design validation
+- Learning board bring-up, measurement, fault finding, and design validation
 - Firmware-hardware co-design from first prototype to a testable system
 
 ---
@@ -135,7 +135,7 @@ My main experience is on the embedded software side. I am now learning how to ta
 > PCB layout and routing
 > STM32 hardware integration
 > power and interface design
-> hardware debugging and validation
+> learning hardware debugging and validation
 ```
 
 ---
