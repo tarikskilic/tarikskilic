@@ -92,18 +92,23 @@ My work sits at the hardware-software boundary. I enjoy taking an idea from comp
 
 ---
 
-## GitHub Stats
+## GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tarikskilic&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0b0f14&title_color=00ff88&icon_color=ffb000&text_color=d6f5e3" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarikskilic&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0b0f14&title_color=00ff88&text_color=d6f5e3" />
+  <a href="https://github.com/tarikskilic?tab=followers">
+    <img src="https://img.shields.io/github/followers/tarikskilic?style=for-the-badge&logo=github&label=Followers&color=00ff88&labelColor=0b0f14" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/tarikskilic?tab=repositories">
+    <img src="https://img.shields.io/github/stars/tarikskilic?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=ffb000&labelColor=0b0f14" alt="GitHub stars" />
+  </a>
+  <a href="https://github.com/tarikskilic?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20Work-View%20Repositories-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0f14" alt="View public repositories" />
+  </a>
 </div>
 
-<br />
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=tarikskilic&theme=dark&hide_border=true&background=0B0F14&ring=00FF88&fire=FFB000&currStreakLabel=00FF88" />
-</div>
+<p align="center">
+  <a href="https://github.com/tarikskilic?tab=overview">View contribution activity on GitHub</a>
+</p>
 
 ---
 
