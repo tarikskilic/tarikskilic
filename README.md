@@ -1,3 +1,7 @@
+<p align="right">
+  <strong>English</strong> · <a href="./README_TR.md">Türkçe</a>
+</p>
+
 <div align="center">
   <a href="https://tenor.com/view/naruto-angry-angry-naruto-naruto-naruto-uzumaki-gif-15217141915597779254">
     <img src="./assets/naruto-banner.gif" alt="Naruto animated profile banner" width="100%" />
